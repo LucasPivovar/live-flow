@@ -1,0 +1,46 @@
+.viewers-tab {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.viewers-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.viewer-item {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  gap: 12px;
+  background-color: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: background-color 0.2s;
+}
+
+.viewer-item:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.viewer-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+}
+
+.viewer-name {
+  font-size: 13px;
+  color: var(--text-main);
+  font-weight: 500;
+}

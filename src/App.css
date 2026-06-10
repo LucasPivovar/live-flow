@@ -1,0 +1,53 @@
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+.app-container {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.main-content {
+  flex: 1;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background-color: #050505; /* Video background placeholder */
+}
+
+.sidebar-container {
+  width: 450px;
+  background-color: var(--bg-panel);
+  border-left: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 1024px) {
+  .sidebar-container {
+    width: 320px;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-container {
+    flex-direction: column;
+    overflow-y: auto;
+  }
+  .main-content {
+    flex: none;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16/9;
+  }
+  .sidebar-container {
+    width: 100%;
+    flex: 1;
+    min-height: 60vh;
+  }
+}
