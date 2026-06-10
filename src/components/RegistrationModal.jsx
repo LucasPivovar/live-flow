@@ -1,11 +1,13 @@
 import React, { useState } from 'react';
 import { Trophy, Gift, Star, ArrowLeft } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
 import { useLiveContext } from '../context/LiveContext';
 import './RegistrationModal.css';
 
 export function RegistrationModal({ onClose }) {
   const [viewMode, setViewMode] = useState('main');
   const { setHasRegistered } = useLiveContext();
+  const navigate = useNavigate();
 
   const handleFormSubmit = (e) => {
     e.preventDefault();
@@ -54,6 +56,9 @@ export function RegistrationModal({ onClose }) {
                 </button>
                 <button className="btn-tertiary full-width" onClick={() => setViewMode('guest')}>
                   Continuar como visitante
+                </button>
+                <button className="btn-tertiary full-width" style={{ marginTop: '8px' }} onClick={() => { onClose(); navigate('/admin'); }}>
+                  Acesso Restrito (Admin)
                 </button>
               </div>
             </>
